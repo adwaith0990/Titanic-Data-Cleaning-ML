@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 pandas
 numpy
 matplotlib
@@ -5,4 +6,13 @@ seaborn
 scikit-learn
 scipy
 jupyter
+=======
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+>>>>>>> 8ba55bf (Initial commit - Titanic Data Cleaning and ML)
 notebook
