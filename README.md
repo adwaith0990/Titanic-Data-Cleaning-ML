@@ -1,100 +1,66 @@
-# 🚢 Titanic Data Cleaning & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange)
-![Status](https://img.shields.io/badge/Project-Completed-success)
+# 🚢 Titanic Data Cleaning and Machine Learning
 
 ## 📌 Project Overview
 
-This project focuses on cleaning, analyzing, and preparing the Titanic passenger dataset for Machine Learning.
+This project focuses on cleaning, analyzing, and preparing the Titanic passenger dataset for machine learning.
 
-The main objective is to identify missing values, duplicate records, incorrect data types, and inconsistent values, followed by data preprocessing, exploratory data analysis (EDA), outlier treatment, and predictive modeling.
-
-Two Machine Learning algorithms are implemented to predict whether a passenger survived the Titanic disaster.
+The main objective is to identify missing values, remove duplicate records, correct inconsistent values, handle outliers, perform exploratory data analysis, and build machine learning models to predict passenger survival.
 
 ## 🎯 Project Objectives
 
 - Identify and handle missing values.
-- Detect duplicate records.
-- Identify inconsistent values.
-- Correct incorrect data types.
+- Detect and remove duplicate records.
+- Correct inconsistent values and data types.
 - Perform Exploratory Data Analysis (EDA).
 - Detect and handle outliers.
 - Encode categorical variables.
-- Perform feature selection.
-- Apply feature scaling.
-- Train and evaluate Machine Learning models.
+- Perform feature selection and feature scaling.
+- Train and evaluate machine learning models.
 
-## 🛠️ Technologies & Libraries
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Programming language |
-| Pandas | Data cleaning and manipulation |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| SciPy | Statistical analysis and Z-score |
-| Scikit-learn | Machine Learning |
-| Jupyter Notebook | Development environment |
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- SciPy
+- Jupyter Notebook
 
 ## 📊 Project Workflow
 
-### 1. Data Collection
-- Load the Titanic dataset using Pandas.
-- Understand the dataset structure.
+1. Import required libraries.
+2. Load the Titanic dataset.
+3. Explore the dataset.
+4. Handle missing values.
+5. Remove duplicate records.
+6. Fix inconsistent values and data types.
+7. Perform Exploratory Data Analysis.
+8. Detect and handle outliers.
+9. Encode categorical variables.
+10. Perform feature selection.
+11. Split the dataset into training and testing sets.
+12. Apply feature scaling.
+13. Train machine learning models.
+14. Evaluate model performance.
+15. Export the cleaned dataset.
 
-### 2. Data Cleaning
-- Identify missing values.
-- Handle missing values using median and mode.
-- Detect duplicate records.
-- Handle inconsistent values.
-- Correct data types.
+## 🤖 Machine Learning Models
 
-### 3. Exploratory Data Analysis (EDA)
-- Survival distribution.
-- Survival by gender.
-- Passenger class and fare analysis.
-- Age distribution and survival.
-- Correlation heatmap.
+Two machine learning algorithms are implemented:
 
-### 4. Outlier Detection & Treatment
-- Histogram analysis.
-- Boxplot visualization.
-- Z-score method.
-- Interquartile Range (IQR).
-- Fare outlier capping.
+- Logistic Regression
+- Random Forest Classifier
 
-### 5. Data Preprocessing
-- Label encoding.
-- One-hot encoding.
-- Feature selection.
-- Train-test splitting.
-- Standardization using StandardScaler.
-
-### 6. Machine Learning Models
-
-Two classification algorithms are implemented:
-
-**Logistic Regression**
-- Used for binary classification.
-- Predicts passenger survival.
-
-**Random Forest Classifier**
-- Uses multiple decision trees.
-- Helps identify important prediction features.
-
-### 7. Model Evaluation
-
-Models are evaluated using:
+Model performance is evaluated using:
 
 - Accuracy Score
 - Confusion Matrix
+- Classification Report
 - Precision
 - Recall
 - F1-Score
-- Classification Report
 
 ## 📁 Project Structure
 
@@ -108,85 +74,47 @@ Titanic-Data-Cleaning-ML/
 └── requirements.txt
 ```
 
-## ⚙️ Installation & Execution
+## ⚙️ Installation and Execution
 
-### Step 1: Clone the Repository
+Clone the repository:
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-### Step 2: Navigate to Project Folder
+Navigate to the project directory:
 
 ```bash
 cd Titanic-Data-Cleaning-ML
 ```
 
-### Step 3: Install Dependencies
+Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 4: Launch Jupyter Notebook
+Launch Jupyter Notebook:
 
 ```bash
 jupyter notebook
 ```
 
-### Step 5: Run the Project
+Open `titanic_ml_complete.ipynb` and run the cells.
 
-Open:
-
-`titanic_ml_complete.ipynb`
-
-Run all cells to perform data cleaning, visualization, preprocessing, and Machine Learning model evaluation.
-
-## 📈 Expected Outputs
+## 📈 Expected Output
 
 - Cleaned Titanic dataset.
-- Missing-value analysis.
 - Data visualization charts.
-- Outlier detection and treatment.
-- Machine Learning predictions.
+- Outlier detection results.
+- Machine learning predictions.
 - Model evaluation reports.
-- Random Forest feature importance.
-
-## 📂 Dataset
-
-The project uses the Titanic passenger dataset containing information such as:
-
-- Passenger ID
-- Passenger Class
-- Name
-- Sex
-- Age
-- Number of Siblings/Spouses
-- Number of Parents/Children
-- Ticket
-- Fare
-- Cabin
-- Embarked
-- Survival Status
-
-## 💡 Key Learnings
-
-Through this project, I gained practical experience in:
-
-- Data cleaning and preprocessing.
-- Handling missing and duplicate values.
-- Exploratory Data Analysis.
-- Statistical outlier detection.
-- Feature engineering and encoding.
-- Machine Learning model development.
-- Model evaluation and interpretation.
+- Feature importance visualization.
 
 ## 👨‍💻 Author
 
-**Data Science & Machine Learning Project**
-
-Developed using Python, Pandas, and Scikit-learn.
+Developed as a Data Cleaning and Machine Learning project using Python.
 
 ## 📜 License
 
-This project is intended for educational and learning purposes.
+This project is available for educational and learning purposes under the MIT License.
